@@ -14,7 +14,7 @@
     "@microsoft/teams-js": "~1.11.0",
     "adaptive-expressions": "^4.15.0",
     "adaptivecards-templating": "^2.2.0",
-    "axios": "^0.21.1",
+    "axios": "^1.13.5",
     "botbuilder": "4.14.1",
     "botbuilder-dialogs": "4.14.1",
     "compression": "1.7.4",
